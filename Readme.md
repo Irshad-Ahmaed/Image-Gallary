@@ -15,7 +15,15 @@ Images are stored in-memory for the purpose of this assignment.
 - Backend storage in server memory (Map)
 - Backend unit tests (Jest + Supertest)
 
-# Backend Setup
+# Setup
+## Repo setup
+**Clone the repository**
+```
+git clone https://github.com/Irshad-Ahmaed/Image-Gallary.git
+cd Image-Gallary
+```
+
+## Backend Setup
 **1.Install Dependencies**
 ```
 cd server
@@ -37,7 +45,7 @@ http://localhost:5000
 npm test
 ```
 
-# Frontend Setup:
+## Frontend Setup:
 **1. Install Dependencies**
 ```
 cd client
