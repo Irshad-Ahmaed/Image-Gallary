@@ -15,7 +15,7 @@ Images are stored in-memory for the purpose of this assignment.
 - Backend storage in server memory (Map)
 - Backend unit tests (Jest + Supertest)
 
-# Setup
+# Project Setup
 ## Repo setup
 **Clone the repository**
 ```
